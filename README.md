@@ -38,7 +38,7 @@ A simple 2D platformer game built in Pyret, inspired by the classic "Floor is La
 
 ## Usage
 - **Controls**:
-  - **Jump**: Space, Up Arrow, W (only when grounded).
+  - **Jump**: Space, Up Arrow, W.
   - **Move Left**: A key.
   - **Move Right**: D key.
   - **Restart**: R key after game over.
